@@ -5,8 +5,11 @@
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/transform",
           "spec_url": [
-            "https://w3c.github.io/csswg-drafts/css-transforms-2/#transform-functions",
-            "https://w3c.github.io/csswg-drafts/css-transforms/#transform-property"
+            "https://drafts.csswg.org/css-transforms-2/#transform-functions",
+            "https://drafts.csswg.org/css-transforms/#transform-property"
+          ],
+          "tags": [
+            "web-features:transforms2d"
           ],
           "support": {
             "chrome": [
@@ -35,6 +38,11 @@
               {
                 "prefix": "-webkit-",
                 "version_added": "49"
+              },
+              {
+                "prefix": "-moz-",
+                "version_added": "≤40",
+                "version_removed": "preview"
               }
             ],
             "firefox_android": "mirror",
@@ -129,6 +137,9 @@
         "3d": {
           "__compat": {
             "description": "3D support",
+            "tags": [
+              "web-features:transforms3d"
+            ],
             "support": {
               "chrome": {
                 "version_added": "12"
@@ -152,10 +163,7 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": {
-                "prefix": "-webkit-",
-                "version_added": "3"
-              }
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,

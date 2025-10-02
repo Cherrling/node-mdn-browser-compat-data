@@ -8,10 +8,12 @@
           "chrome": {
             "version_added": "102"
           },
-          "chrome_android": "mirror",
+          "chrome_android": {
+            "version_added": "109"
+          },
           "edge": "mirror",
           "firefox": {
-            "version_added": false
+            "version_added": "111"
           },
           "firefox_android": "mirror",
           "ie": {
@@ -19,17 +21,13 @@
           },
           "oculus": "mirror",
           "opera": "mirror",
-          "opera_android": {
-            "version_added": false
-          },
+          "opera_android": "mirror",
           "safari": {
             "version_added": "15.2"
           },
           "safari_ios": "mirror",
           "samsunginternet_android": "mirror",
-          "webview_android": {
-            "version_added": false
-          }
+          "webview_android": "mirror"
         },
         "status": {
           "experimental": false,
@@ -45,10 +43,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -56,17 +56,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -79,19 +75,14 @@
             "description": "Synchronous implementation of the <code>close()</code> method",
             "support": {
               "chrome": {
-                "version_added": "108",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "Sync Access Handle All Sync Surface",
-                    "value_to_set": "Enabled"
-                  }
-                ]
+                "version_added": "108"
               },
-              "chrome_android": "mirror",
+              "chrome_android": {
+                "version_added": "109"
+              },
               "edge": "mirror",
               "firefox": {
-                "version_added": false
+                "version_added": "111"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -101,14 +92,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -123,10 +114,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -134,17 +127,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -157,19 +146,14 @@
             "description": "Synchronous implementation of the <code>flush()</code> method",
             "support": {
               "chrome": {
-                "version_added": "108",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "Sync Access Handle All Sync Surface",
-                    "value_to_set": "Enabled"
-                  }
-                ]
+                "version_added": "108"
               },
-              "chrome_android": "mirror",
+              "chrome_android": {
+                "version_added": "109"
+              },
               "edge": "mirror",
               "firefox": {
-                "version_added": false
+                "version_added": "111"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -179,14 +163,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -201,10 +185,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -212,17 +198,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -235,19 +217,14 @@
             "description": "Synchronous implementation of the <code>getSize()</code> method",
             "support": {
               "chrome": {
-                "version_added": "108",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "Sync Access Handle All Sync Surface",
-                    "value_to_set": "Enabled"
-                  }
-                ]
+                "version_added": "108"
               },
-              "chrome_android": "mirror",
+              "chrome_android": {
+                "version_added": "109"
+              },
               "edge": "mirror",
               "firefox": {
-                "version_added": false
+                "version_added": "111"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -257,14 +234,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -279,10 +256,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -290,17 +269,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -317,10 +292,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -328,17 +305,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -351,19 +324,14 @@
             "description": "Synchronous implementation of the <code>truncate()</code> method",
             "support": {
               "chrome": {
-                "version_added": "108",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "Sync Access Handle All Sync Surface",
-                    "value_to_set": "Enabled"
-                  }
-                ]
+                "version_added": "108"
               },
-              "chrome_android": "mirror",
+              "chrome_android": {
+                "version_added": "109"
+              },
               "edge": "mirror",
               "firefox": {
-                "version_added": false
+                "version_added": "111"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -373,14 +341,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -395,10 +363,12 @@
             "chrome": {
               "version_added": "102"
             },
-            "chrome_android": "mirror",
+            "chrome_android": {
+              "version_added": "109"
+            },
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "111"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -406,17 +376,13 @@
             },
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": {
-              "version_added": false
-            },
+            "opera_android": "mirror",
             "safari": {
               "version_added": "15.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": false
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,

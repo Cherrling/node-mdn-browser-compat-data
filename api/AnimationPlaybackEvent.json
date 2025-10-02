@@ -3,7 +3,10 @@
     "AnimationPlaybackEvent": {
       "__compat": {
         "mdn_url": "https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent",
-        "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#the-animationplaybackevent-interface",
+        "spec_url": "https://drafts.csswg.org/web-animations-1/#the-animationplaybackevent-interface",
+        "tags": [
+          "web-features:web-animations"
+        ],
         "support": {
           "chrome": {
             "version_added": "84"
@@ -37,7 +40,10 @@
         "__compat": {
           "description": "<code>AnimationPlaybackEvent()</code> constructor",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/AnimationPlaybackEvent",
-          "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#dom-animationplaybackevent-animationplaybackevent",
+          "spec_url": "https://drafts.csswg.org/web-animations-1/#dom-animationplaybackevent-animationplaybackevent",
+          "tags": [
+            "web-features:web-animations"
+          ],
           "support": {
             "chrome": {
               "version_added": "84"
@@ -71,7 +77,10 @@
       "currentTime": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/currentTime",
-          "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#dom-animationplaybackevent-currenttime",
+          "spec_url": "https://drafts.csswg.org/web-animations-1/#dom-animationplaybackevent-currenttime",
+          "tags": [
+            "web-features:web-animations"
+          ],
           "support": {
             "chrome": {
               "version_added": "84"
@@ -105,7 +114,10 @@
       "timelineTime": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/timelineTime",
-          "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#dom-animationplaybackevent-timelinetime",
+          "spec_url": "https://drafts.csswg.org/web-animations-1/#dom-animationplaybackevent-timelinetime",
+          "tags": [
+            "web-features:web-animations"
+          ],
           "support": {
             "chrome": {
               "version_added": "84"

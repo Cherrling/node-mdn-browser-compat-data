@@ -7,15 +7,7 @@
           "spec_url": "https://w3c.github.io/mathml-core/#dfn-maction",
           "support": {
             "chrome": {
-              "version_added": "105",
-              "impl_url": "https://crrev.com/c/3720717",
-              "flags": [
-                {
-                  "type": "preference",
-                  "name": "#enable-experimental-web-platform-features",
-                  "value_to_set": "Enabled"
-                }
-              ],
+              "version_added": "109",
               "notes": "This follows MathML Core: Only the first child is rendered while the others have their <code>display</code> set to <code>none</code>. <code>actiontype</code> and <code>selection</code> attributes are ignored."
             },
             "chrome_android": "mirror",
@@ -74,39 +66,6 @@
               "experimental": false,
               "standard_track": false,
               "deprecated": true
-            }
-          },
-          "restyle": {
-            "__compat": {
-              "support": {
-                "chrome": {
-                  "version_added": false
-                },
-                "chrome_android": "mirror",
-                "edge": "mirror",
-                "firefox": {
-                  "version_added": "1",
-                  "version_removed": "9"
-                },
-                "firefox_android": "mirror",
-                "ie": {
-                  "version_added": false
-                },
-                "oculus": "mirror",
-                "opera": "mirror",
-                "opera_android": "mirror",
-                "safari": {
-                  "version_added": false
-                },
-                "safari_ios": "mirror",
-                "samsunginternet_android": "mirror",
-                "webview_android": "mirror"
-              },
-              "status": {
-                "experimental": false,
-                "standard_track": false,
-                "deprecated": true
-              }
             }
           },
           "statusline": {

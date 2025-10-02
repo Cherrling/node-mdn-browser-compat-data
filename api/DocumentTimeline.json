@@ -3,7 +3,10 @@
     "DocumentTimeline": {
       "__compat": {
         "mdn_url": "https://developer.mozilla.org/docs/Web/API/DocumentTimeline",
-        "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#the-documenttimeline-interface",
+        "spec_url": "https://drafts.csswg.org/web-animations-1/#the-documenttimeline-interface",
+        "tags": [
+          "web-features:web-animations"
+        ],
         "support": {
           "chrome": {
             "version_added": "84"
@@ -37,7 +40,10 @@
         "__compat": {
           "description": "<code>DocumentTimeline()</code> constructor",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/DocumentTimeline/DocumentTimeline",
-          "spec_url": "https://w3c.github.io/csswg-drafts/web-animations-1/#dom-documenttimeline-documenttimeline",
+          "spec_url": "https://drafts.csswg.org/web-animations-1/#dom-documenttimeline-documenttimeline",
+          "tags": [
+            "web-features:web-animations"
+          ],
           "support": {
             "chrome": {
               "version_added": "84"

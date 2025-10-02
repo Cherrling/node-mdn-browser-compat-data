@@ -4,7 +4,7 @@
       "box-shadow": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/box-shadow",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-backgrounds/#box-shadow",
+          "spec_url": "https://drafts.csswg.org/css-backgrounds/#box-shadow",
           "support": {
             "chrome": [
               {
@@ -70,16 +70,7 @@
               }
             ],
             "samsunginternet_android": "mirror",
-            "webview_android": [
-              {
-                "version_added": "≤37",
-                "notes": "Shadows affect layout in this browser. For example, if you cast an outer shadow to a box with a <code>width</code> of <code>100%</code>, then you'll see a scrollbar."
-              },
-              {
-                "prefix": "-webkit-",
-                "version_added": "≤37"
-              }
-            ]
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -139,15 +130,7 @@
               ],
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": [
-                {
-                  "version_added": "≤37"
-                },
-                {
-                  "prefix": "-webkit-",
-                  "version_added": "≤37"
-                }
-              ]
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -212,15 +195,7 @@
                 }
               ],
               "samsunginternet_android": "mirror",
-              "webview_android": [
-                {
-                  "version_added": "≤37"
-                },
-                {
-                  "prefix": "-webkit-",
-                  "version_added": "≤37"
-                }
-              ]
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -277,15 +252,7 @@
               ],
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": [
-                {
-                  "version_added": "≤37"
-                },
-                {
-                  "prefix": "-webkit-",
-                  "version_added": "≤37"
-                }
-              ]
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,

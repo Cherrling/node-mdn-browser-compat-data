@@ -11,8 +11,8 @@
                 "version_added": "25"
               },
               {
-                "version_added": "14",
-                "alternative_name": "X-Webkit-CSP"
+                "alternative_name": "X-Webkit-CSP",
+                "version_added": "14"
               }
             ],
             "chrome_android": {
@@ -26,17 +26,17 @@
                 "version_added": "23"
               },
               {
-                "version_added": "4",
-                "alternative_name": "X-Content-Security-Policy"
+                "alternative_name": "X-Content-Security-Policy",
+                "version_added": "4"
               }
             ],
             "firefox_android": {
               "version_added": "23"
             },
             "ie": {
+              "alternative_name": "X-Content-Security-Policy",
               "version_added": "10",
-              "notes": "Only supporting 'sandbox' directive.",
-              "alternative_name": "X-Content-Security-Policy"
+              "notes": "Only supporting 'sandbox' directive."
             },
             "oculus": "mirror",
             "opera": {
@@ -48,8 +48,8 @@
                 "version_added": "7"
               },
               {
-                "version_added": "6",
-                "alternative_name": "X-Webkit-CSP"
+                "alternative_name": "X-Webkit-CSP",
+                "version_added": "6"
               }
             ],
             "safari_ios": "mirror",
@@ -290,6 +290,40 @@
             },
             "status": {
               "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "fenced-frame-src": {
+          "__compat": {
+            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/fenced-frame-src",
+            "spec_url": "https://wicg.github.io/fenced-frame/#new-csp-directive",
+            "support": {
+              "chrome": {
+                "version_added": "117"
+              },
+              "chrome_android": "mirror",
+              "edge": "mirror",
+              "firefox": {
+                "version_added": false
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": false
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": true,
               "standard_track": true,
               "deprecated": false
             }
@@ -699,17 +733,16 @@
         "prefetch-src": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/prefetch-src",
-            "spec_url": "https://w3c.github.io/webappsec-csp/#directive-prefetch-src",
             "support": {
               "chrome": {
                 "version_added": false,
-                "notes": "See <a href='https://crbug.com/801561'>bug 801561</a>."
+                "impl_url": "https://crbug.com/801561"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
                 "version_added": false,
-                "notes": "See <a href='https://bugzil.la/1457204'>bug 1457204</a>."
+                "impl_url": "https://bugzil.la/1457204"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -719,17 +752,17 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false,
-                "notes": "See <a href='https://webkit.org/b/185070'>bug 185070</a>."
+                "version_added": "16.3",
+                "impl_url": "https://webkit.org/b/185070"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
-              "standard_track": true,
-              "deprecated": false
+              "experimental": false,
+              "standard_track": false,
+              "deprecated": true
             }
           }
         },
@@ -770,6 +803,8 @@
         },
         "report-sample": {
           "__compat": {
+            "description": "<code>report-sample</code> source value",
+            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/Sources#report-sample",
             "support": {
               "chrome": {
                 "version_added": "59"
@@ -779,7 +814,7 @@
                 "version_added": "≤79"
               },
               "firefox": {
-                "version_added": null
+                "version_added": "63"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -823,7 +858,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -874,43 +909,13 @@
             }
           }
         },
-        "require-sri-for": {
-          "__compat": {
-            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/require-sri-for",
-            "support": {
-              "chrome": {
-                "version_added": "54"
-              },
-              "chrome_android": "mirror",
-              "edge": "mirror",
-              "firefox": {
-                "version_added": false
-              },
-              "firefox_android": "mirror",
-              "ie": {
-                "version_added": false
-              },
-              "oculus": "mirror",
-              "opera": "mirror",
-              "opera_android": "mirror",
-              "safari": {
-                "version_added": false
-              },
-              "safari_ios": "mirror",
-              "samsunginternet_android": "mirror",
-              "webview_android": "mirror"
-            },
-            "status": {
-              "experimental": false,
-              "standard_track": false,
-              "deprecated": true
-            }
-          }
-        },
         "require-trusted-types-for": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/require-trusted-types-for",
             "spec_url": "https://w3c.github.io/trusted-types/dist/spec/#require-trusted-types-for-csp-directive",
+            "tags": [
+              "web-features:trusted-types"
+            ],
             "support": {
               "chrome": {
                 "version_added": "83"
@@ -1018,7 +1023,8 @@
           },
           "external_scripts": {
             "__compat": {
-              "description": "With external scripts",
+              "description": "External scripts with hash",
+              "spec_url": "https://w3c.github.io/webappsec-csp/#external-hash",
               "support": {
                 "chrome": {
                   "version_added": "59"
@@ -1028,7 +1034,7 @@
                   "version_added": "≤79"
                 },
                 "firefox": {
-                  "version_added": null
+                  "version_added": "116"
                 },
                 "firefox_android": "mirror",
                 "ie": {
@@ -1038,7 +1044,7 @@
                 "opera": "mirror",
                 "opera_android": "mirror",
                 "safari": {
-                  "version_added": null
+                  "version_added": "15.6"
                 },
                 "safari_ios": "mirror",
                 "samsunginternet_android": "mirror",
@@ -1046,6 +1052,40 @@
               },
               "status": {
                 "experimental": false,
+                "standard_track": true,
+                "deprecated": false
+              }
+            }
+          },
+          "inline-speculation-rules": {
+            "__compat": {
+              "description": "<code>inline-speculation-rules</code> source expression",
+              "spec_url": "https://wicg.github.io/nav-speculation/speculation-rules.html#content-security-policy",
+              "support": {
+                "chrome": {
+                  "version_added": "110"
+                },
+                "chrome_android": "mirror",
+                "edge": "mirror",
+                "firefox": {
+                  "version_added": false
+                },
+                "firefox_android": "mirror",
+                "ie": {
+                  "version_added": false
+                },
+                "oculus": "mirror",
+                "opera": "mirror",
+                "opera_android": "mirror",
+                "safari": {
+                  "version_added": false
+                },
+                "safari_ios": "mirror",
+                "samsunginternet_android": "mirror",
+                "webview_android": "mirror"
+              },
+              "status": {
+                "experimental": true,
                 "standard_track": true,
                 "deprecated": false
               }
@@ -1106,7 +1146,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "15.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -1140,7 +1180,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "15.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -1155,7 +1195,8 @@
         },
         "strict-dynamic": {
           "__compat": {
-            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/script-src#strict-dynamic",
+            "description": "<code>strict-dynamic</code> source value",
+            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/Sources#strict-dynamic",
             "support": {
               "chrome": {
                 "version_added": "52"
@@ -1247,7 +1288,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "15.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -1281,7 +1322,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "15.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -1298,6 +1339,9 @@
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/trusted-types",
             "spec_url": "https://w3c.github.io/trusted-types/dist/spec/#trusted-types-csp-directive",
+            "tags": [
+              "web-features:trusted-types"
+            ],
             "support": {
               "chrome": {
                 "version_added": "83"
@@ -1332,7 +1376,8 @@
         },
         "unsafe-hashes": {
           "__compat": {
-            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/script-src#unsafe-hashes",
+            "description": "<code>unsafe-hashes</code> source value",
+            "mdn_url": "https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/Sources#unsafe-hashes",
             "support": {
               "chrome": {
                 "version_added": "69"
@@ -1340,8 +1385,7 @@
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": false,
-                "notes": "See <a href='https://bugzil.la/1343950'>bug 1343950</a>."
+                "version_added": "109"
               },
               "firefox_android": "mirror",
               "ie": {

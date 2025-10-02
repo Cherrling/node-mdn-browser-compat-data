@@ -4,6 +4,9 @@
       "__compat": {
         "mdn_url": "https://developer.mozilla.org/docs/Web/API/OffscreenCanvasRenderingContext2D",
         "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#the-offscreen-2d-rendering-context",
+        "tags": [
+          "web-features:offscreen-canvas"
+        ],
         "support": {
           "chrome": {
             "version_added": "69"
@@ -21,7 +24,7 @@
           "opera": "mirror",
           "opera_android": "mirror",
           "safari": {
-            "version_added": false
+            "version_added": "16.4"
           },
           "safari_ios": "mirror",
           "samsunginternet_android": "mirror",
@@ -36,6 +39,9 @@
       "arc": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-arc-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -53,7 +59,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -69,6 +75,9 @@
       "arcTo": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-arcto-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -86,7 +95,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -102,6 +111,9 @@
       "beginPath": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-beginpath-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -119,7 +131,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -135,6 +147,9 @@
       "bezierCurveTo": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-beziercurveto-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -152,7 +167,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -168,6 +183,9 @@
       "canvas": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-canvas-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -185,7 +203,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -201,6 +219,9 @@
       "clearRect": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-clearrect-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -218,7 +239,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -234,6 +255,9 @@
       "clip": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-clip-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -251,7 +275,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -267,6 +291,9 @@
       "closePath": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-closepath-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -284,7 +311,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -300,10 +327,13 @@
       "commit": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/OffscreenCanvasRenderingContext2D/commit",
-          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#offscreencontext2d-commit",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
-              "version_added": "69"
+              "version_added": false,
+              "impl_url": "https://crbug.com/40948469"
             },
             "chrome_android": "mirror",
             "edge": "mirror",
@@ -318,7 +348,40 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": false,
+            "deprecated": true
+          }
+        }
+      },
+      "createConicGradient": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-createconicgradient",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
               "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -334,6 +397,9 @@
       "createImageData": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-createimagedata-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -351,7 +417,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -367,6 +433,9 @@
       "createLinearGradient": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-createlineargradient-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -384,7 +453,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -400,6 +469,9 @@
       "createPattern": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-createpattern-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -417,7 +489,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -433,6 +505,9 @@
       "createRadialGradient": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-createradialgradient-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -450,7 +525,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -466,6 +541,9 @@
       "direction": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-direction-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -483,7 +561,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -499,6 +577,9 @@
       "drawImage": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-drawimage-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -516,7 +597,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -532,6 +613,9 @@
       "ellipse": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-ellipse-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -549,7 +633,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -565,6 +649,9 @@
       "fill": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fill-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -582,7 +669,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -598,6 +685,9 @@
       "fillRect": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fillrect-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -615,7 +705,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -631,6 +721,9 @@
       "fillStyle": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fillstyle-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -648,7 +741,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -664,6 +757,9 @@
       "fillText": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-filltext-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -681,7 +777,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -704,7 +800,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": "105"
+              "version_added": "116"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -730,6 +826,9 @@
       "font": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-font-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -738,6 +837,105 @@
             "edge": "mirror",
             "firefox": {
               "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "fontKerning": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fontkerning",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": false
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "fontStretch": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fontstretch",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "117"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": false
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "fontVariantCaps": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-fontvariantcaps",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "117"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -763,6 +961,9 @@
       "getImageData": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-getimagedata-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -780,7 +981,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -796,6 +997,9 @@
       "getLineDash": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-getlinedash-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -813,7 +1017,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -829,6 +1033,9 @@
       "getTransform": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-gettransform-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "80"
@@ -846,7 +1053,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -862,6 +1069,9 @@
       "globalAlpha": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-globalalpha-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -879,7 +1089,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -895,6 +1105,9 @@
       "globalCompositeOperation": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-globalcompositeoperation-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -912,7 +1125,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -928,6 +1141,9 @@
       "imageSmoothingEnabled": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-imagesmoothingenabled-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -945,7 +1161,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -968,7 +1184,43 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": "105"
+              "version_added": false
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "isContextLost": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-iscontextlost",
+          "tags": [
+            "web-features:canvas-context-lost"
+          ],
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "125"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -994,6 +1246,9 @@
       "isPointInPath": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-ispointinpath-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1011,7 +1266,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1027,6 +1282,9 @@
       "isPointInStroke": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-ispointinstroke-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1035,6 +1293,39 @@
             "edge": "mirror",
             "firefox": {
               "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "letterSpacing": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-letterspacing",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "115"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -1060,6 +1351,9 @@
       "lineCap": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-linecap-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1077,7 +1371,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1093,6 +1387,9 @@
       "lineDashOffset": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-linedashoffset-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1110,7 +1407,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1126,6 +1423,9 @@
       "lineJoin": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-linejoin-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1143,7 +1443,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1159,6 +1459,9 @@
       "lineTo": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-lineto-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1176,7 +1479,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1192,6 +1495,9 @@
       "lineWidth": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-linewidth-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1209,7 +1515,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1225,6 +1531,9 @@
       "measureText": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-measuretext-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1242,7 +1551,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1258,6 +1567,9 @@
       "miterLimit": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-miterlimit-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1275,7 +1587,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1291,6 +1603,9 @@
       "moveTo": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-moveto-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1308,7 +1623,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1324,6 +1639,9 @@
       "putImageData": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-putimagedata-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1341,7 +1659,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1357,6 +1675,9 @@
       "quadraticCurveTo": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-quadraticcurveto-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1374,7 +1695,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1390,6 +1711,9 @@
       "rect": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-rect-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1407,7 +1731,41 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "reset": {
+        "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/OffscreenCanvasRenderingContext2D#canvasrenderingcontext2d.reset",
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-reset",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "113"
+            },
+            "firefox_android": "mirror",
+            "ie": {
               "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1423,6 +1781,9 @@
       "resetTransform": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-resettransform-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1440,7 +1801,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1456,6 +1817,9 @@
       "restore": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-restore-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1473,7 +1837,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1489,6 +1853,9 @@
       "rotate": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-rotate-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1506,7 +1873,40 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "roundRect": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-roundrect",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "112"
+            },
+            "firefox_android": "mirror",
+            "ie": {
               "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1522,6 +1922,9 @@
       "save": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-save-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1539,7 +1942,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1555,6 +1958,9 @@
       "scale": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-scale-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1572,7 +1978,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1588,6 +1994,9 @@
       "setLineDash": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-setlinedash-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1605,7 +2014,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1621,6 +2030,9 @@
       "setTransform": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-settransform-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1638,7 +2050,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1654,6 +2066,9 @@
       "shadowBlur": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-shadowblur-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1671,7 +2086,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1687,6 +2102,9 @@
       "shadowColor": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-shadowcolor-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1704,7 +2122,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1720,6 +2138,9 @@
       "shadowOffsetX": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-shadowoffsetx-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1737,7 +2158,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1753,6 +2174,9 @@
       "shadowOffsetY": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-shadowoffsety-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1770,7 +2194,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1786,6 +2210,9 @@
       "stroke": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-stroke-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1803,7 +2230,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1819,6 +2246,9 @@
       "strokeRect": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-strokerect-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1836,7 +2266,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1852,6 +2282,9 @@
       "strokeStyle": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-strokestyle-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1869,7 +2302,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1885,6 +2318,9 @@
       "strokeText": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-stroketext-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1902,7 +2338,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1918,6 +2354,9 @@
       "textAlign": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-textalign-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1935,7 +2374,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -1951,6 +2390,9 @@
       "textBaseline": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-textbaseline-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -1959,6 +2401,39 @@
             "edge": "mirror",
             "firefox": {
               "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "textRendering": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-textrendering",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "116"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -1984,6 +2459,9 @@
       "transform": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-transform-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -2001,7 +2479,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -2017,6 +2495,9 @@
       "translate": {
         "__compat": {
           "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-translate-dev",
+          "tags": [
+            "web-features:offscreen-canvas"
+          ],
           "support": {
             "chrome": {
               "version_added": "69"
@@ -2025,6 +2506,39 @@
             "edge": "mirror",
             "firefox": {
               "version_added": "105"
+            },
+            "firefox_android": "mirror",
+            "ie": {
+              "version_added": false
+            },
+            "oculus": "mirror",
+            "opera": "mirror",
+            "opera_android": "mirror",
+            "safari": {
+              "version_added": "16.4"
+            },
+            "safari_ios": "mirror",
+            "samsunginternet_android": "mirror",
+            "webview_android": "mirror"
+          },
+          "status": {
+            "experimental": false,
+            "standard_track": true,
+            "deprecated": false
+          }
+        }
+      },
+      "wordSpacing": {
+        "__compat": {
+          "spec_url": "https://html.spec.whatwg.org/multipage/canvas.html#dom-context-2d-wordspacing",
+          "support": {
+            "chrome": {
+              "version_added": "99"
+            },
+            "chrome_android": "mirror",
+            "edge": "mirror",
+            "firefox": {
+              "version_added": "115"
             },
             "firefox_android": "mirror",
             "ie": {

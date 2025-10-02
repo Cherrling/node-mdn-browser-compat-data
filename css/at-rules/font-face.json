@@ -5,7 +5,10 @@
         "__compat": {
           "description": "<code>@font-face</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-face-rule",
+          "spec_url": "https://drafts.csswg.org/css-fonts/#font-face-rule",
+          "tags": [
+            "web-features:font-face"
+          ],
           "support": {
             "chrome": {
               "version_added": "1"
@@ -112,6 +115,9 @@
         "OpenType_COLRv1": {
           "__compat": {
             "description": "OpenType COLRv1 rendering",
+            "tags": [
+              "web-features:colrv1"
+            ],
             "support": {
               "chrome": {
                 "version_added": "98"
@@ -119,14 +125,7 @@
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "105",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "gfx.font_rendering.colr_v1.enabled",
-                    "value_to_set": "true"
-                  }
-                ]
+                "version_added": "107"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -259,6 +258,9 @@
             "description": "WOFF",
             "mdn_url": "https://developer.mozilla.org/docs/Web/Guide/WOFF",
             "spec_url": "https://www.w3.org/TR/WOFF/#OverallStructure",
+            "tags": [
+              "web-features:font-face"
+            ],
             "support": {
               "chrome": {
                 "version_added": "6"
@@ -300,6 +302,9 @@
             "description": "WOFF 2",
             "mdn_url": "https://developer.mozilla.org/docs/Web/Guide/WOFF",
             "spec_url": "https://w3c.github.io/woff/woff2/#FileStructure",
+            "tags": [
+              "web-features:font-face"
+            ],
             "support": {
               "chrome": {
                 "version_added": "36"
@@ -338,7 +343,7 @@
         "ascent-override": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/ascent-override",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-metrics-override-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-metrics-override-desc",
             "support": {
               "chrome": {
                 "version_added": "87"
@@ -372,7 +377,7 @@
         "descent-override": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/descent-override",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-metrics-override-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-metrics-override-desc",
             "support": {
               "chrome": {
                 "version_added": "87"
@@ -406,7 +411,7 @@
         "font-display": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-display",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-display-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-display-desc",
             "support": {
               "chrome": {
                 "version_added": "60"
@@ -442,7 +447,10 @@
         "font-family": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-family",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-family-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-family-desc",
+            "tags": [
+              "web-features:font-face"
+            ],
             "support": {
               "chrome": {
                 "version_added": "4"
@@ -483,9 +491,12 @@
         },
         "font-feature-settings": {
           "__compat": {
+            "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-feature-settings",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-rend-desc",
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": false,
+                "impl_url": "https://crbug.com/40398871"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
@@ -508,7 +519,7 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "10"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -524,7 +535,7 @@
         "font-stretch": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-stretch",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-prop-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-prop-desc",
             "support": {
               "chrome": {
                 "version_added": "62"
@@ -564,7 +575,7 @@
         "font-style": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-style",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-prop-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-prop-desc",
             "support": {
               "chrome": {
                 "version_added": "4"
@@ -606,7 +617,7 @@
         "font-variant": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-variant",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-variant-prop",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-variant-prop",
             "support": {
               "chrome": {
                 "version_added": "4"
@@ -648,10 +659,11 @@
         "font-variation-settings": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-variation-settings",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-rend-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-rend-desc",
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": false,
+                "impl_url": "https://crbug.com/40398871"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
@@ -682,7 +694,7 @@
         "font-weight": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/font-weight",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-prop-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-prop-desc",
             "support": {
               "chrome": {
                 "version_added": "4"
@@ -724,7 +736,7 @@
         "line-gap-override": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/line-gap-override",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#font-metrics-override-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#font-metrics-override-desc",
             "support": {
               "chrome": {
                 "version_added": "87"
@@ -758,7 +770,7 @@
         "size-adjust": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/size-adjust",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts-5/#size-adjust-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts-5/#size-adjust-desc",
             "support": {
               "chrome": {
                 "version_added": "92"
@@ -778,7 +790,7 @@
                 "version_added": false
               },
               "safari": {
-                "version_added": false
+                "version_added": "17"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -794,7 +806,10 @@
         "src": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/src",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#src-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#src-desc",
+            "tags": [
+              "web-features:font-face"
+            ],
             "support": {
               "chrome": {
                 "version_added": "4"
@@ -832,12 +847,47 @@
               "deprecated": false
             }
           },
+          "drop_invalid_item": {
+            "__compat": {
+              "description": "Drop invalid item (not src string)",
+              "support": {
+                "chrome": {
+                  "version_added": "108",
+                  "partial_implementation": true,
+                  "notes": "Chrome drops invalid item for <code>tech()</code> but not other invalid values"
+                },
+                "chrome_android": "mirror",
+                "edge": "mirror",
+                "firefox": {
+                  "version_added": "109"
+                },
+                "firefox_android": "mirror",
+                "ie": {
+                  "version_added": false
+                },
+                "oculus": "mirror",
+                "opera": "mirror",
+                "opera_android": "mirror",
+                "safari": {
+                  "version_added": false
+                },
+                "safari_ios": "mirror",
+                "samsunginternet_android": "mirror",
+                "webview_android": "mirror"
+              },
+              "status": {
+                "experimental": false,
+                "standard_track": true,
+                "deprecated": false
+              }
+            }
+          },
           "format_keyword": {
             "__compat": {
               "description": "<code>format(keyword)</code>",
               "support": {
                 "chrome": {
-                  "version_added": false
+                  "version_added": "108"
                 },
                 "chrome_android": "mirror",
                 "edge": "mirror",
@@ -907,7 +957,7 @@
               "description": "<code>tech(keyword)</code>",
               "support": {
                 "chrome": {
-                  "version_added": false
+                  "version_added": "108"
                 },
                 "chrome_android": "mirror",
                 "edge": "mirror",
@@ -934,7 +984,7 @@
                 "opera": "mirror",
                 "opera_android": "mirror",
                 "safari": {
-                  "version_added": false
+                  "version_added": "17"
                 },
                 "safari_ios": "mirror",
                 "samsunginternet_android": "mirror",
@@ -951,7 +1001,7 @@
         "unicode-range": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/@font-face/unicode-range",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-fonts/#unicode-range-desc",
+            "spec_url": "https://drafts.csswg.org/css-fonts/#unicode-range-desc",
             "support": {
               "chrome": {
                 "version_added": "1"

@@ -4,7 +4,7 @@
       "display": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/display",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-display/#the-display-properties",
+          "spec_url": "https://drafts.csswg.org/css-display/#the-display-properties",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -32,9 +32,7 @@
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": {
-              "version_added": "≤37"
-            }
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -111,7 +109,7 @@
           "__compat": {
             "description": "<code>&lt;display-outside&gt;</code>",
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/display-outside",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-display/#typedef-display-outside",
+            "spec_url": "https://drafts.csswg.org/css-display/#typedef-display-outside",
             "support": {
               "chrome": {
                 "version_added": "1"
@@ -150,6 +148,9 @@
         },
         "flex": {
           "__compat": {
+            "tags": [
+              "web-features:flexbox"
+            ],
             "support": {
               "chrome": [
                 {
@@ -220,15 +221,7 @@
               ],
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": [
-                {
-                  "version_added": "4.4"
-                },
-                {
-                  "prefix": "-webkit-",
-                  "version_added": "≤37"
-                }
-              ]
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -271,6 +264,9 @@
         },
         "grid": {
           "__compat": {
+            "tags": [
+              "web-features:grid"
+            ],
             "support": {
               "chrome": {
                 "version_added": "57"
@@ -303,8 +299,8 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": {
-                "notes": "Samsung Internet added this earlier than the corresponding Chrome version would indicate.",
-                "version_added": "6.0"
+                "version_added": "6.0",
+                "notes": "Samsung Internet added this earlier than the corresponding Chrome version would indicate."
               },
               "webview_android": "mirror"
             },
@@ -349,9 +345,7 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": {
-                "version_added": "≤37"
-              }
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -362,6 +356,9 @@
         },
         "inline-flex": {
           "__compat": {
+            "tags": [
+              "web-features:flexbox"
+            ],
             "support": {
               "chrome": [
                 {
@@ -404,15 +401,7 @@
               ],
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": [
-                {
-                  "version_added": "4.4"
-                },
-                {
-                  "prefix": "-webkit-",
-                  "version_added": "≤37"
-                }
-              ]
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -423,6 +412,9 @@
         },
         "inline-grid": {
           "__compat": {
+            "tags": [
+              "web-features:grid"
+            ],
             "support": {
               "chrome": {
                 "version_added": "57"
@@ -455,8 +447,8 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": {
-                "notes": "Samsung Internet added this earlier than the corresponding Chrome version would indicate.",
-                "version_added": "6.0"
+                "version_added": "6.0",
+                "notes": "Samsung Internet added this earlier than the corresponding Chrome version would indicate."
               },
               "webview_android": "mirror"
             },
@@ -494,9 +486,7 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": {
-                "version_added": "≤37"
-              }
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -505,10 +495,78 @@
             }
           }
         },
+        "is_transitionable": {
+          "__compat": {
+            "description": "Transitionable when setting <code>transition-behavior: allow-discrete</code>",
+            "spec_url": "https://drafts.csswg.org/css-display-4/#display-animation",
+            "support": {
+              "chrome": {
+                "version_added": "117"
+              },
+              "chrome_android": "mirror",
+              "edge": "mirror",
+              "firefox": {
+                "version_added": false
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": false
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": true,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "keyframe_animatable": {
+          "__compat": {
+            "description": "<code>@keyframe</code> animatable",
+            "spec_url": "https://drafts.csswg.org/css-display-4/#display-animation",
+            "support": {
+              "chrome": {
+                "version_added": "116"
+              },
+              "chrome_android": "mirror",
+              "edge": "mirror",
+              "firefox": {
+                "version_added": false
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": false
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": true,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
         "list-item": {
           "__compat": {
             "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/display-listitem",
-            "spec_url": "https://w3c.github.io/csswg-drafts/css-display/#typedef-display-listitem",
+            "spec_url": "https://drafts.csswg.org/css-display/#typedef-display-listitem",
             "support": {
               "chrome": {
                 "version_added": "1"
@@ -534,9 +592,7 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": {
-                "version_added": "≤37"
-              }
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -582,14 +638,7 @@
           "__compat": {
             "support": {
               "chrome": {
-                "version_added": "87",
-                "flags": [
-                  {
-                    "type": "preference",
-                    "name": "#enable-experimental-web-platform-features",
-                    "value_to_set": "Enabled"
-                  }
-                ]
+                "version_added": "109"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
@@ -622,16 +671,14 @@
             "description": "Multi-keyword values",
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": "115"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
                 "version_added": "70"
               },
-              "firefox_android": {
-                "version_added": false
-              },
+              "firefox_android": "mirror",
               "ie": {
                 "version_added": false
               },
@@ -687,10 +734,7 @@
                 "version_added": "1.0",
                 "notes": "Chrome 65 stopped creating layout objects for elements inside an <code>&lt;iframe&gt;</code> with <code>display:none</code> applied."
               },
-              "webview_android": {
-                "version_added": "≤37",
-                "notes": "WebView 65 stopped creating layout objects for elements inside an <code>&lt;iframe&gt;</code> with <code>display:none</code> applied."
-              }
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,
@@ -699,9 +743,8 @@
             }
           }
         },
-        "ruby_values": {
+        "ruby": {
           "__compat": {
-            "description": "<code>ruby</code>, <code>ruby-base</code>, <code>ruby-base-container</code>, <code>ruby-text</code>, and <code>ruby-text-container</code>",
             "support": {
               "chrome": {
                 "version_added": false
@@ -735,9 +778,148 @@
             }
           }
         },
-        "table_values": {
+        "ruby-base": {
           "__compat": {
-            "description": "<code>table</code>, <code>table-cell</code>, <code>table-column</code>, <code>table-column-group</code>, <code>table-footer-group</code>, <code>table-header-group</code>, <code>table-row</code>, and <code>table-row-group</code>",
+            "support": {
+              "chrome": {
+                "version_added": false
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12",
+                "version_removed": "79"
+              },
+              "firefox": {
+                "version_added": "38"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "7"
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "ruby-base-container": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": false
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12",
+                "version_removed": "79"
+              },
+              "firefox": {
+                "version_added": "38"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "7"
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "ruby-text": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": false
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12",
+                "version_removed": "79"
+              },
+              "firefox": {
+                "version_added": "38"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "7"
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "ruby-text-container": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": false
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12",
+                "version_removed": "79"
+              },
+              "firefox": {
+                "version_added": "38"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "7"
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table": {
+          "__compat": {
             "support": {
               "chrome": {
                 "version_added": "1"
@@ -763,9 +945,259 @@
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
-              "webview_android": {
-                "version_added": "≤37"
-              }
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-cell": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-column": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-column-group": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-footer-group": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-header-group": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-row": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
+        },
+        "table-row-group": {
+          "__compat": {
+            "support": {
+              "chrome": {
+                "version_added": "1"
+              },
+              "chrome_android": "mirror",
+              "edge": {
+                "version_added": "12"
+              },
+              "firefox": {
+                "version_added": "1"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": "8"
+              },
+              "oculus": "mirror",
+              "opera": {
+                "version_added": "7"
+              },
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "1"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
             },
             "status": {
               "experimental": false,

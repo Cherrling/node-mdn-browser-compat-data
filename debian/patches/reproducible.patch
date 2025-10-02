@@ -1,11 +1,11 @@
 Description: render build reproducible
 Author: Yadd <yadd@debian.org>
 Forwarded: not-needed
-Last-Update: 2022-09-19
+Last-Update: 2024-05-17
 
---- a/scripts/release/build.ts
-+++ b/scripts/release/build.ts
-@@ -31,7 +31,7 @@
+--- a/scripts/build/index.ts
++++ b/scripts/build/index.ts
+@@ -33,7 +33,7 @@
   */
  export const generateMeta = (): any => ({
    version: packageJson.version,

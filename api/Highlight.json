@@ -2,7 +2,11 @@
   "api": {
     "Highlight": {
       "__compat": {
-        "spec_url": "https://w3c.github.io/csswg-drafts/css-highlight-api-1/#highlight",
+        "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight",
+        "spec_url": "https://drafts.csswg.org/css-highlight-api/#highlight",
+        "tags": [
+          "web-features:highlight"
+        ],
         "support": {
           "chrome": {
             "version_added": "105"
@@ -10,7 +14,7 @@
           "chrome_android": "mirror",
           "edge": "mirror",
           "firefox": {
-            "version_added": false
+            "version_added": "preview"
           },
           "firefox_android": "mirror",
           "ie": {
@@ -20,14 +24,14 @@
           "opera": "mirror",
           "opera_android": "mirror",
           "safari": {
-            "version_added": false
+            "version_added": "17.2"
           },
           "safari_ios": "mirror",
           "samsunginternet_android": "mirror",
           "webview_android": "mirror"
         },
         "status": {
-          "experimental": true,
+          "experimental": false,
           "standard_track": true,
           "deprecated": false
         }
@@ -35,7 +39,11 @@
       "Highlight": {
         "__compat": {
           "description": "<code>Highlight()</code> constructor",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-highlight-api-1/#dom-highlight-highlight",
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/Highlight",
+          "spec_url": "https://drafts.csswg.org/css-highlight-api/#dom-highlight-highlight",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -43,7 +51,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -53,14 +61,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -68,6 +76,10 @@
       },
       "add": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/add",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -75,7 +87,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -85,14 +97,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -100,6 +112,10 @@
       },
       "clear": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/clear",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -107,7 +123,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -117,14 +133,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -132,6 +148,10 @@
       },
       "delete": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/delete",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -139,7 +159,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -149,14 +169,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -164,6 +184,10 @@
       },
       "entries": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/entries",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -171,7 +195,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -181,14 +205,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -196,6 +220,10 @@
       },
       "forEach": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/forEach",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -203,7 +231,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -213,14 +241,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -228,6 +256,10 @@
       },
       "has": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/has",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -235,7 +267,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -245,14 +277,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -260,6 +292,10 @@
       },
       "keys": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/keys",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -267,7 +303,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -277,14 +313,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -292,7 +328,11 @@
       },
       "priority": {
         "__compat": {
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-highlight-api-1/#dom-highlight-priority",
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/priority",
+          "spec_url": "https://drafts.csswg.org/css-highlight-api/#dom-highlight-priority",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -300,7 +340,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -310,14 +350,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -325,6 +365,10 @@
       },
       "size": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/size",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -332,7 +376,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -342,14 +386,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -357,7 +401,11 @@
       },
       "type": {
         "__compat": {
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-highlight-api-1/#dom-highlight-type",
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/type",
+          "spec_url": "https://drafts.csswg.org/css-highlight-api/#enumdef-highlighttype",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -365,7 +413,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -375,14 +423,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -390,6 +438,10 @@
       },
       "values": {
         "__compat": {
+          "mdn_url": "https://developer.mozilla.org/docs/Web/API/Highlight/values",
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -397,7 +449,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -407,14 +459,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }
@@ -422,6 +474,9 @@
       },
       "@@iterator": {
         "__compat": {
+          "tags": [
+            "web-features:highlight"
+          ],
           "support": {
             "chrome": {
               "version_added": "105"
@@ -429,7 +484,7 @@
             "chrome_android": "mirror",
             "edge": "mirror",
             "firefox": {
-              "version_added": false
+              "version_added": "preview"
             },
             "firefox_android": "mirror",
             "ie": {
@@ -439,14 +494,14 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "17.2"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
-            "experimental": true,
+            "experimental": false,
             "standard_track": true,
             "deprecated": false
           }

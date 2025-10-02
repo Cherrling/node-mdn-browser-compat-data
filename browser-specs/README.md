@@ -11,6 +11,7 @@ cross-references, WebIDL, quality, etc.
 ## Table of Contents
 
 - [Installation and usage](#installation-and-usage)
+- [Upgrading](#upgrading)
 <!-- COMMON-TOC: start -->
 - [Spec object](#spec-object)
   - [`url`](#url)
@@ -18,6 +19,9 @@ cross-references, WebIDL, quality, etc.
   - [`title`](#title)
   - [`shortTitle`](#shorttitle)
   - [`categories`](#categories)
+  - [`standing`](#standing)
+  - [`obsoletedBy`](#obsoletedby)
+  - [`formerNames`](#formernames)
   - [`series`](#series)
     - [`series.shortname`](#seriesshortname)
     - [`series.currentSpecification`](#seriescurrentspecification)
@@ -35,10 +39,12 @@ cross-references, WebIDL, quality, etc.
   - [`groups`](#groups)
   - [`release`](#release)
     - [`release.url`](#releaseurl)
+    - [`release.status`](#releasestatus)
     - [`release.filename`](#releasefilename)
     - [`release.pages`](#releasepages)
   - [`nightly`](#nightly)
     - [`nightly.url`](#nightlyurl)
+    - [`nightly.status`](#nightlystatus)
     - [`nightly.alternateUrls`](#nightlyalternateurls)
     - [`nightly.filename`](#nightlyfilename)
     - [`nightly.pages`](#nightlypages)
@@ -49,6 +55,7 @@ cross-references, WebIDL, quality, etc.
     - [`tests.testPaths`](#teststestpaths)
     - [`tests.excludePaths`](#testsexcludepaths)
   - [`source`](#source)
+- [Spec identifiers](#spec-identifiers)
 - [How to add/update/delete a spec](#how-to-addupdatedelete-a-spec)
 - [Versioning](#versioning)<!-- COMMON-TOC: end -->
 - [Spec selection criteria](#spec-selection-criteria)
@@ -73,6 +80,15 @@ Alternatively, you can fetch [`index.json`](https://w3c.github.io/browser-specs/
 or retrieve the list from the [`web-specs@latest` branch](https://github.com/w3c/browser-specs/tree/web-specs%40latest),
 and filter the resulting list to only preserve specs that have `"browser"` in
 their `categories` property.
+
+## Upgrading
+
+The only breaking change in version `4.x` is that some spec entries may not
+have a `nightly` property. This happens for specs that are not public. An
+example of a non public spec is an ISO standard. In such cases, the `url`
+property targets the public page that describes the spec on the standardization
+organization's web site. To upgrade from version `3.x` to version `4.x`, make
+sure that your code can handle specs without a `nightly` property.
 
 <!-- COMMON-BODY: start -->
 ## Spec object
@@ -129,7 +145,13 @@ Each specification in the list comes with the following properties:
 
 The versioned (but not dated) URL for the spec. For W3C specs published as
 TR documents, this is the TR URL. For WHATWG specs, this is the URL of the
-living standard. In other cases, this is the URL of the latest Editor's Draft.
+living standard. For specs developed by an organization that does not provide
+a public version of the spec such as ISO, this is the URL of the page that
+describes the spec on the organization's web site. In other cases, this is the
+URL of the latest Editor's Draft.
+
+The URL should be relatively stable but may still change over time. See
+[Spec identifiers](#spec-identifiers) for details.
 
 The `url` property is always set.
 
@@ -149,6 +171,9 @@ actual shortname of the fork spec. For instance, given an exception handling
 fork of the WebAssembly spec for which the raw shortname would be
 `exception-handling`, the actual spec shortname will be
 `wasm-js-api-1-fork-exception-handling`.
+
+The shortname should be relatively stable but may still change over time. See
+[Spec identifiers](#spec-identifiers) for details.
 
 The `shortname` property is always set.
 
@@ -182,6 +207,51 @@ browsers.
 The `categories` property is always set. Value may be an empty array for some of
 the specs in the `web-specs` package. Value always contains `"browser"` for
 specs in the `browser-specs` package.
+
+
+### `standing`
+
+A rough approximation of whether the spec is in good standing, meaning that,
+regardless of its current status, it should be regarded as a spec that gets some
+love from targeted implementers and as a spec that has some well-defined scope,
+whether the spec has not yet matured enough or should only be viewed as a
+collection of interesting ideas for now, or whether development of the spec has
+been discontinued.
+
+Specs for which the status is "Unofficial Proposal Draft" or "A Collection of
+Interesting Ideas" typically have a standing set to `"pending"` (but there may
+be exceptions).
+
+Specs whose status is "Discontinued Draft" typically have a standing set to
+`"discontinued"`.
+
+The `standing` property is always set. Value may either be `"good"`, `"pending"`
+or `"discontinued"`. Value is always `"good"` for specs in the `browser-specs`
+package.
+
+
+### `obsoletedBy`
+
+An array that contains the list of shortnames of specs that replace or otherwise
+obsolete the contents of a discontinued spec.
+
+The `obsoletedBy` property is only set when `standing` is `"discontinued"`,
+provided that there are indeed specs that replace the contents of the spec.
+
+
+### `formerNames`
+
+An array that contains the list of shortnames that were used to identify the
+spec in the past. The property is not meant to provide an exhaustive list of all
+the shortnames that a spec ever had, but just a list of the shortnames that the
+spec used to have *in browser-specs*.
+
+By definition, shortnames listed in `formerNames` properties are not *current*
+shortnames. They can be used in projects that consume the list of specs to track
+a specification over time.
+
+The `formerNames` property is only set for specs that used to be known under a
+different `shortname` in browser-specs.
 
 
 ### `series`
@@ -245,9 +315,11 @@ title, the property is set to the actual (possibly long) series title.
 #### `series.releaseUrl`
 
 The URL of the latest published snapshot for the spec series. For leveled specs
-(those that create a series), this matches the unversioned URL. That
-unversioned URL should return the specification identified by the
-[`currentSpecification`](#seriescurrentspecification) property.
+(those that create a series), this matches the unversioned URL. In most cases,
+that unversioned URL will return the specification identified by the
+[`currentSpecification`](#seriescurrentspecification) property. It may return
+an earlier level though, e.g. when the current specification has not yet been
+published as a TR document.
 
 For instance, this property will be set to `https://www.w3.org/TR/css-fonts/`
 for all specifications in the CSS Fonts series.
@@ -261,7 +333,8 @@ The `releaseUrl` property is only set for W3C specs published as TR documents.
 
 For leveled specs (those that create a series), this matches the unversioned URL
 that allows to access the latest Editor's Draft of the current specification in
-the series.
+the series. That unversioned URL should return the specification identified by
+the [`currentSpecification`](#seriescurrentspecification) property.
 
 For instance, this property will be set to `https://drafts.csswg.org/css-fonts/`
 for all specifications in the CSS Fonts series.
@@ -269,7 +342,8 @@ for all specifications in the CSS Fonts series.
 For specs that are not part of a series of specs, this matches the
 [`nightly.url`](#nightlyurl) property.
 
-The `nightlyUrl` property is always set.
+The `nightlyUrl` property is always set when the [`nightly`](#nightly) property
+is set.
 
 
 ### `seriesVersion`
@@ -325,7 +399,7 @@ abandoned.
 An array that lists shortnames of known forks of the spec in the list.
 
 The `forks` property is only set when there exists at least one fork of the
-spec in the list, meaning when there is an entry in the list that has a
+spec in the list, in other words when there is an entry in the list that has a
 [`forkOf`](#forkof) property set to the spec's shortname.
 
 
@@ -363,6 +437,16 @@ URL (see [`url`](#url)).
 The `url` property is always set.
 
 
+#### `release.status`
+
+The status of the latest published snapshot of the spec. See
+[Documents published at W3C](https://www.w3.org/standards/types) for possible
+values, e.g. "Recommendation", "Candidate Recommendation Draft", "Draft
+Registry" or "Working Draft".
+
+The `status` property is always set.
+
+
 #### `release.filename`
 
 The filename of the resource that gets served when the default URL is fetched.
@@ -386,7 +470,9 @@ The `pages` property is only set for specs identified as multipage specs.
 An object that represents the latest Editor's Draft of the spec, or the living
 standard when the concept of Editor's Draft does not exist.
 
-The `nightly` property is always set.
+The `nightly` property is always set unless the spec does not have a public
+version available through a URL. For instance, ISO specs are not publicly
+available.
 
 
 #### `nightly.url`
@@ -399,7 +485,20 @@ versioned URL is considered to be the latest Editor's Draft if the spec does
 neither exist in the W3C API nor in Specref. The [`source`](#source) property
 details the actual provenance.
 
+The URL should be relatively stable but may still change over time. See
+[Spec identifiers](#spec-identifiers) for details.
+
 The `url` property is always set.
+
+
+#### `nightly.status`
+
+The status of the nightly version of the spec. This is typically "Editor's
+Draft" or "Living Standard", but can also be "Draft Community Group Report"
+for Community Group drafts, "Unofficial Proposal Draft" for some unofficial
+CSS specifications, "Internet Standard" for IETF specifications, etc.
+
+The `status` property is always set.
 
 
 #### `nightly.alternateUrls`
@@ -416,7 +515,7 @@ Alternate URLs should only be used to ease mapping between external sources and
 specs in `browser-specs`. The canonical URL in [`nightly.url`](#nightlyurl)
 should be preferred to reference a spec otherwise.
 
-Alternate URLs are only set when needed, meaning when an alternate URL is
+Alternate URLs are only set when needed, in other words when an alternate URL is
 effectively in use in some external source and when the external source cannot
 easily be updated to use the canonical URL. In particular, the list is not meant
 to be exhaustive.
@@ -517,16 +616,70 @@ The `excludePaths` property is seldom set.
 The provenance for the `title` and `nightly` property values. Can be one of:
 - `w3c`: information retrieved from the [W3C API](https://w3c.github.io/w3c-api/)
 - `specref`: information retrieved from [Specref](https://www.specref.org/)
+- `ietf`: information retrieved from the [IETF datatracker](https://datatracker.ietf.org)
 - `spec`: information retrieved from the spec itself
 
 The `source` property is always set.
 
 
+## Spec identifiers
+
+An entry in browser-specs contains properties that can be viewed as
+identifiers: [`shortname`](#shortname), [`url`](#url), and
+[`nightly.url`](#nightlyurl). Please note that these identifiers are not fully
+stable.
+
+The `shortname` property should remain mostly stable over time. The `shortname`
+may still change though, for instance when a W3C specification starts being
+published as a TR document with a shortname that is different from the one used
+during incubation, or when an IETF specification gets published as an RFC.
+Starting in July 2023, when the `shortname` of a specification changes in
+browser-specs, the previous `shortname` gets added to a
+[`formerNames`](#formernames) property. This makes it possible to track a
+specification entry over time in browser-specs.
+
+The `url` property contains a URL of the specification that can be regarded as
+canonical and mostly stable too, but that URL will typically change when a
+specification starts getting published as a formal technical document, or when
+a specification transitions from one organization or group to another one.
+
+The `nightly.url` property is the least stable identifier of a specification.
+That URL may be under the control of an individual or group, who may decide to
+change the URL at any time. Or it may be affected by a change of status. For
+instance, the `nightly.url` property will change when a W3C spec incubated in
+the Web Platform Incubator Community Group (WICG) transitions to a Working
+Group, or when a new version of an IETF draft gets published.
+
+If your project tracks specifications over time and relies on browser-specs to
+gather information about these specifications, you will need to record the
+`shortname` of the specifications you're tracking, and apply the following
+algorithm to find the relevant specification entry in browser-specs:
+
+1. Look for an entry in browser-specs whose `shortname` matches the recorded
+shortname. If one is found, that is the relevant specification entry.
+2. Look for entries in browser-specs that have the recorded shortname in its
+`formerNames` property. If one is found, that is the relevant specification
+entry.
+3. If you found more than one entry in the previous step, that looks like a bug
+in browser-specs, please [raise an
+issue](https://github.com/w3c/browser-specs/issues/new).
+3. If you're still looking for a relevant specification entry at this point
+whereas the recorded shortname used to exist in browser-specs, that looks like
+a bug in browser-specs too, please [raise an
+issue](https://github.com/w3c/browser-specs/issues/new).
+
+Shortname changes may occur in major and minor releases of npm packages but not
+in patch releases.
+
+
 ## How to add/update/delete a spec
 
-If you believe that a spec should be added, modified, or removed from the list,
-or if you would like to otherwise contribute to this project, please check
-[contributing instructions](CONTRIBUTING.md).
+If you believe that a spec should be added to the list, check the [selection
+criteria](#spec-selection-criteria) below and use the ["New spec" issue
+template](https://github.com/w3c/browser-specs/issues/new/choose).
+
+For other types of changes, please check [contributing
+instructions](CONTRIBUTING.md).
 
 
 ## Spec selection criteria
@@ -544,7 +697,7 @@ appear in the list. For instance, the list contains the HTML LS spec, but not
 HTML 4.01 or HTML 5).
 2. The spec is being developed by a well-known standardization or
 pre-standardization group. Today, this means a W3C Working Group or Community
-Group, the WHATWG, the IETF, the TC39 group or the Khronos Group.
+Group, the WHATWG, the IETF, the TC39 group, the Khronos Group, the Alliance for Open Media (AOM), or ISO.
 4. The spec sits at the application layer or is "close to it". For instance,
 most IETF specs are likely out of scope, but some that are exposed to Web developers are in scope.
 5. The spec defines normative content (terms, CSS, IDL), or it contains

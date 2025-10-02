@@ -3,7 +3,7 @@
     "CSSStyleSheet": {
       "__compat": {
         "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet",
-        "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#the-cssstylesheet-interface",
+        "spec_url": "https://drafts.csswg.org/cssom/#the-cssstylesheet-interface",
         "support": {
           "chrome": {
             "version_added": "1"
@@ -43,7 +43,10 @@
         "__compat": {
           "description": "<code>CSSStyleSheet()</code> constructor",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/CSSStyleSheet",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-cssstylesheet",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-cssstylesheet",
+          "tags": [
+            "web-features:constructed-stylesheets"
+          ],
           "support": {
             "chrome": {
               "version_added": "73"
@@ -58,19 +61,13 @@
               "version_added": false
             },
             "oculus": "mirror",
-            "opera": {
-              "version_added": "53"
-            },
-            "opera_android": {
-              "version_added": "47"
-            },
+            "opera": "mirror",
+            "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
-            "samsunginternet_android": {
-              "version_added": "9.0"
-            },
+            "samsunginternet_android": "mirror",
             "webview_android": "mirror"
           },
           "status": {
@@ -78,13 +75,51 @@
             "standard_track": true,
             "deprecated": false
           }
+        },
+        "options_baseURL_parameter": {
+          "__compat": {
+            "description": "<code>options.baseURL</code> parameter",
+            "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheetinit-baseurl",
+            "tags": [
+              "web-features:constructed-stylesheets"
+            ],
+            "support": {
+              "chrome": {
+                "version_added": false,
+                "impl_url": "https://crbug.com/40207149"
+              },
+              "chrome_android": "mirror",
+              "edge": "mirror",
+              "firefox": {
+                "version_added": "101"
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": false
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": "16.4"
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": false,
+              "standard_track": true,
+              "deprecated": false
+            }
+          }
         }
       },
       "addRule": {
         "__compat": {
           "description": "<code>addRule()</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/addRule",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-addrule",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-addrule",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -120,7 +155,7 @@
       "cssRules": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/cssRules",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-cssrules",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-cssrules",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -161,7 +196,7 @@
         "__compat": {
           "description": "<code>deleteRule()</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/deleteRule",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-deleterule",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-deleterule",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -202,7 +237,7 @@
         "__compat": {
           "description": "<code>insertRule()</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/insertRule",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-insertrule",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-insertrule",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -277,7 +312,7 @@
       "ownerRule": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/ownerRule",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-ownerrule",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-ownerrule",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -318,7 +353,7 @@
         "__compat": {
           "description": "<code>removeRule()</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/removeRule",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-removerule",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-removerule",
           "support": {
             "chrome": {
               "version_added": "1"
@@ -356,7 +391,10 @@
       "replace": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/replace",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-replace",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-replace",
+          "tags": [
+            "web-features:constructed-stylesheets"
+          ],
           "support": {
             "chrome": {
               "version_added": "73"
@@ -374,7 +412,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -390,7 +428,10 @@
       "replaceSync": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/replaceSync",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-replacesync",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-replacesync",
+          "tags": [
+            "web-features:constructed-stylesheets"
+          ],
           "support": {
             "chrome": {
               "version_added": "73"
@@ -408,7 +449,7 @@
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": false
+              "version_added": "16.4"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
@@ -424,7 +465,7 @@
       "rules": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/rules",
-          "spec_url": "https://w3c.github.io/csswg-drafts/cssom/#dom-cssstylesheet-rules",
+          "spec_url": "https://drafts.csswg.org/cssom/#dom-cssstylesheet-rules",
           "support": {
             "chrome": {
               "version_added": "1"

@@ -3,12 +3,15 @@
     "types": {
       "calc-constant": {
         "__compat": {
-          "description": "&lt;calc-constant&gt;",
+          "description": "<code>&lt;calc-constant&gt;</code>",
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/calc-constant",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-values/#calc-constants",
+          "spec_url": "https://drafts.csswg.org/css-values/#calc-constants",
+          "tags": [
+            "web-features:calc-constants"
+          ],
           "support": {
             "chrome": {
-              "version_added": false
+              "version_added": "99"
             },
             "chrome_android": "mirror",
             "edge": "mirror",
@@ -38,14 +41,17 @@
         "NaN": {
           "__compat": {
             "description": "<code>NaN</code> constant",
+            "tags": [
+              "web-features:calc-constants"
+            ],
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": "99"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "108"
+                "version_added": "114"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -55,14 +61,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -71,9 +77,12 @@
         "e": {
           "__compat": {
             "description": "<code>e</code> constant",
+            "tags": [
+              "web-features:calc-constants"
+            ],
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": "110"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
@@ -103,15 +112,18 @@
         },
         "infinity": {
           "__compat": {
-            "description": "<code>infinity</code> & <code>-infinity</code> constants",
+            "description": "<code>infinity</code> and <code>-infinity</code> constants",
+            "tags": [
+              "web-features:calc-constants"
+            ],
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": "99"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "108"
+                "version_added": "114"
               },
               "firefox_android": "mirror",
               "ie": {
@@ -121,14 +133,14 @@
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "16"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
               "webview_android": "mirror"
             },
             "status": {
-              "experimental": true,
+              "experimental": false,
               "standard_track": true,
               "deprecated": false
             }
@@ -137,9 +149,12 @@
         "pi": {
           "__compat": {
             "description": "<code>pi</code> constant",
+            "tags": [
+              "web-features:calc-constants"
+            ],
             "support": {
               "chrome": {
-                "version_added": false
+                "version_added": "109"
               },
               "chrome_android": "mirror",
               "edge": "mirror",

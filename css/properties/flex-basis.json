@@ -4,7 +4,10 @@
       "flex-basis": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/flex-basis",
-          "spec_url": "https://w3c.github.io/csswg-drafts/css-flexbox/#flex-basis-property",
+          "spec_url": "https://drafts.csswg.org/css-flexbox/#flex-basis-property",
+          "tags": [
+            "web-features:flexbox"
+          ],
           "support": {
             "chrome": [
               {
@@ -70,15 +73,7 @@
             ],
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": [
-              {
-                "version_added": "4.4"
-              },
-              {
-                "prefix": "-webkit-",
-                "version_added": "≤37"
-              }
-            ]
+            "webview_android": "mirror"
           },
           "status": {
             "experimental": false,
@@ -89,6 +84,9 @@
         "auto": {
           "__compat": {
             "description": "<code>auto</code>",
+            "tags": [
+              "web-features:flexbox"
+            ],
             "support": {
               "chrome": {
                 "version_added": "22"
@@ -157,11 +155,9 @@
               },
               "oculus": "mirror",
               "opera": "mirror",
-              "opera_android": {
-                "version_added": false
-              },
+              "opera_android": "mirror",
               "safari": {
-                "version_added": false
+                "version_added": "15.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -188,8 +184,8 @@
                   "version_added": "94"
                 },
                 {
-                  "version_added": "22",
-                  "prefix": "-moz-"
+                  "prefix": "-moz-",
+                  "version_added": "22"
                 }
               ],
               "firefox_android": "mirror",
@@ -198,9 +194,7 @@
               },
               "oculus": "mirror",
               "opera": "mirror",
-              "opera_android": {
-                "version_added": false
-              },
+              "opera_android": "mirror",
               "safari": {
                 "version_added": "16"
               },
@@ -228,8 +222,8 @@
                   "version_added": "66"
                 },
                 {
-                  "version_added": "22",
-                  "prefix": "-moz-"
+                  "prefix": "-moz-",
+                  "version_added": "22"
                 }
               ],
               "firefox_android": "mirror",
@@ -238,9 +232,7 @@
               },
               "oculus": "mirror",
               "opera": "mirror",
-              "opera_android": {
-                "version_added": false
-              },
+              "opera_android": "mirror",
               "safari": {
                 "version_added": "16"
               },
@@ -268,8 +260,8 @@
                   "version_added": "66"
                 },
                 {
-                  "version_added": "22",
-                  "prefix": "-moz-"
+                  "prefix": "-moz-",
+                  "version_added": "22"
                 }
               ],
               "firefox_android": "mirror",
@@ -278,9 +270,7 @@
               },
               "oculus": "mirror",
               "opera": "mirror",
-              "opera_android": {
-                "version_added": false
-              },
+              "opera_android": "mirror",
               "safari": {
                 "version_added": "16"
               },

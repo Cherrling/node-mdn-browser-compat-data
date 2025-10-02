@@ -1,0 +1,16 @@
+Description: don't try to compile with swc (not available)
+Author: Yadd <yadd@debian.org>
+Forwarded: not-needed
+Last-Update: 2024-05-17
+
+--- a/tsconfig.json
++++ b/tsconfig.json
+@@ -19,7 +19,6 @@
+   "typeRoots": ["./node_modules/@types", "./types"],
+   "ts-node": {
+     "esm": true,
+-    "files": true,
+-    "swc": true
++    "files": true
+   }
+ }

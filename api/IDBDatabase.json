@@ -10,9 +10,9 @@
               "version_added": "24"
             },
             {
+              "prefix": "webkit",
               "version_added": "23",
-              "version_removed": "57",
-              "prefix": "webkit"
+              "version_removed": "57"
             }
           ],
           "chrome_android": "mirror",
@@ -24,9 +24,9 @@
               "version_added": "16"
             },
             {
+              "prefix": "moz",
               "version_added": "10",
-              "version_removed": "16",
-              "prefix": "moz"
+              "version_removed": "16"
             }
           ],
           "firefox_android": {
@@ -52,9 +52,9 @@
               "version_added": "4.4"
             },
             {
+              "prefix": "webkit",
               "version_added": "≤37",
-              "version_removed": "57",
-              "prefix": "webkit"
+              "version_removed": "57"
             }
           ]
         },
@@ -364,6 +364,46 @@
             "experimental": false,
             "standard_track": true,
             "deprecated": false
+          }
+        },
+        "option_durability_parameter_readwriteflush": {
+          "__compat": {
+            "description": "<code>option.durability</code> parameter supports <code>readwriteflush</code>",
+            "support": {
+              "chrome": {
+                "version_added": false
+              },
+              "chrome_android": "mirror",
+              "edge": "mirror",
+              "firefox": {
+                "version_added": "40",
+                "flags": [
+                  {
+                    "type": "preference",
+                    "name": "dom.indexedDB.experimental",
+                    "value_to_set": "true"
+                  }
+                ]
+              },
+              "firefox_android": "mirror",
+              "ie": {
+                "version_added": false
+              },
+              "oculus": "mirror",
+              "opera": "mirror",
+              "opera_android": "mirror",
+              "safari": {
+                "version_added": false
+              },
+              "safari_ios": "mirror",
+              "samsunginternet_android": "mirror",
+              "webview_android": "mirror"
+            },
+            "status": {
+              "experimental": true,
+              "standard_track": false,
+              "deprecated": false
+            }
           }
         }
       },
